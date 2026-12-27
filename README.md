@@ -1,25 +1,39 @@
-# Ableton Live 10.1.19 MIDI Remote Scripts 
+# Ableton Live 10.1.19 MIDI Remote Scripts
 
-Unofficial repository for Ableton Live 10.1.19 MIDI Remote Scripts Python Sources by Julien Bayle
+Unofficial repository for Ableton Live 10.1.19 MIDI Remote Scripts Python sources, by Julien Bayle / Structure Void.
 
-You can find more informations on this page :
-https://julienbayle.studio/ableton-live-midi-remote-scripts
+> **This repository is a frozen archive.** It is kept as a reference for Live 10. It is not developed any further, and issues and pull requests are closed.
 
-You can read the PythonLiveAPI extracted documentation :
-https://julienbayle.studio/PythonLiveAPI_documentation/Live10.1.19.xml
+## Sources for the other versions of Live
 
-**AND FOR FRENCH PEOPLE:**
+| Live version | Repository |
+| --- | --- |
+| Live 12 | [AbletonLive12_MIDIRemoteScripts](https://github.com/gluon/AbletonLive12_MIDIRemoteScripts) |
+| Live 11 | [AbletonLive11_MIDIRemoteScripts](https://github.com/gluon/AbletonLive11_MIDIRemoteScripts) |
+| Live 10.1 | this repository |
+| Live 9.6 | [AbletonLive9_RemoteScripts](https://github.com/gluon/AbletonLive9_RemoteScripts) |
 
-**SI VOUS VOULEZ MAÎTRISER TOTALEMENT ABLETON LIVE SUITE 11**
+## Documentation
 
-**NOUS PROPOSONS DES FORMATIONS FINANÇABLES À MARSEILLE OU EN LIGNE :**
-[ABLETON LIVE SUITE 11](https://structure-void.com/formations/ableton-live)  ET  [MAX FOR LIVE](https://structure-void.com/formations/max-for-live)
+The unofficial documentation these scripts never had: [midiremotescripts.structure-void.com](https://midiremotescripts.structure-void.com?utm_source=github&utm_medium=readme&utm_campaign=live10)
 
+It covers the Live Object Model from Live 9 to Live 12 ([Live 10 reference](https://midiremotescripts.structure-void.com/reference/live10/Live.runtime/)), the framework itself, and how to go from an idea to a working script. It replaces the XML page that used to be linked here.
 
-## UPDATED on 20th May 2020
+## Controlling Live from other software
 
-===> **NO support given, ONLY source files !**
+If you want to control Live rather than write a Remote Script, have a look at [LiveOSCQuery](https://github.com/gluon/LiveOSCQuery). It is a free and open source Remote Script that exposes Live as an OSCQuery server, for Live 12.1 and later ([more about it](https://structure-void.com/tools/liveoscquery/)).
 
-===> **Don't contact Ableton for support about this repository**
+## What is in here
 
-Please enjoy.
+- The decompiled Python sources of the scripts shipped with Live 10.1.19. The `ATOMSQ` script was added in July 2020.
+- These are Python 2.7 sources. Live 11 and later run Python 3, so these scripts will not work there as they are.
+
+If you try to modify a script, keep a copy of your original `MIDI Remote Scripts` folder.
+
+## Formations en français
+
+Formations finançables, à Marseille ou en ligne : [Ableton Live Suite](https://structure-void.com/formations/ableton-live) et [Max for Live](https://structure-void.com/formations/max-for-live).
+
+## Support
+
+No support is given, only source files. Please don't contact Ableton about this repository.
