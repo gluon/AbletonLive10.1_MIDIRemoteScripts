@@ -27,7 +27,6 @@ If you want to control Live rather than write a Remote Script, have a look at [L
 
 - The decompiled Python sources of the scripts shipped with Live 10.1.19. The `ATOMSQ` script was added in July 2020.
 - These are Python 2.7 sources. Live 11 and later run Python 3, so these scripts will not work there as they are.
-- `_Generic/testing` is only available as `.pyc` files.
 
 If you try to modify a script, keep a copy of your original `MIDI Remote Scripts` folder.
 
